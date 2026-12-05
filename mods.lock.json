@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-01T11:40:29Z",
+ "generated_at": "2026-12-05T14:00:42Z",
  "mods": {
   "109": {
    "archive": "siege.zip",
@@ -831,15 +831,15 @@
   },
   "5879473": {
    "archive": "earth-maps.zip",
-   "bytes": 4143093,
-   "date_updated": 1778087829,
+   "bytes": 5094960,
+   "date_updated": 1787468858,
    "folder": "earth-maps",
-   "md5": "20a993fa8621e8bb305a941d66a272cb",
-   "modfile_id": 7710769,
+   "md5": "db5e4b346beedbbbfc8f0675e291f1a7",
+   "modfile_id": 8128927,
    "name": "Earth Maps",
    "name_id": "earth-maps",
    "url": "https://mod.io/g/0ad/m/earth-maps",
-   "version": "0.28.3"
+   "version": "0.28.6"
   },
   "59": {
    "archive": "zh-lang.zip",
